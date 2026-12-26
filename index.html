@@ -8,250 +8,432 @@
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     
     <style>
-        /* ======================================================================
-           CSS STYLES
-           ====================================================================== */
+        
+/* ================= GLOBAL STYLES ================= */
 
-        /* Global Reset and Typography */
-         body {
-            margin: 0;
-            font-family: 'Roboto', sans-serif;
-            background-color: #f8fafc; /* Professional Off-White */
-            color: #1e293b; /* Slate Dark Gray */
-            scroll-behavior: smooth;
-            line-height: 1.6;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        /* Navigation Bar */
-        .app-bar {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background-color: #0f172a; /* Deep Navy */
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            height: 64px;
-            display: flex;
-            align-items: center;
-        }
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
 
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            width: 100%;
-        }
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
 
-        .app-title {
-            color: #ffffff;
-            font-size: 20px;
-            font-weight: 700;
-        }
+/* ================= NAVIGATION BAR ================= */
 
-        .nav-links a {
-            color: #cbd5e1;
-            padding: 0 15px;
-            font-size: 14px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
+.app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #0f172a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    height: 64px;
+    display: flex;
+    align-items: center;
+}
 
-        .nav-links a:hover {
-            color: #5eead4; /* Teal Accent */
-        }
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
 
-        /* ======================================================================
-           HERO SECTION
-           ====================================================================== */
-        .hero-section {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            padding: 100px 24px;
-            text-align: center;
-            color: white;
-        }
+.app-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
 
-        .profile-avatar-container {
-            display: inline-block;
-            border: 4px solid #00bfa5;
-            border-radius: 50%;
-            padding: 5px;
-            margin-bottom: 20px;
-        }
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
 
-        .profile-avatar {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            display: block;
-        }
+.nav-links a {
+    color: #cbd5e1;
+    padding: 0 6px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
 
-        .hero-section h1 {
-            font-size: 48px;
-            font-weight: 800;
-            margin: 0;
-        }
+.nav-links a:hover {
+    color: #5eead4;
+}
 
-        .subtitle {
-            font-size: 20px;
-            color: #94a3b8;
-            margin-top: 10px;
-        }
+/* ================= HERO SECTION ================= */
 
-        /* Buttons */
-        .hero-buttons {
-            margin-top: 32px;
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-        }
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    padding: 100px 24px;
+    text-align: center;
+    color: white;
+}
 
-        .btn {
-            padding: 14px 28px;
-            border-radius: 8px;
-            font-weight: 700;
-            cursor: pointer;
-            border: none;
-            font-size: 16px;
-            transition: all 0.3s ease;
-        }
+.profile-avatar-container {
+    display: inline-block;
+    border: 4px solid #00bfa5;
+    border-radius: 50%;
+    padding: 5px;
+    margin-bottom: 20px;
+}
 
-        .btn-primary {
-            background-color: #00bfa5; /* Flutter Teal */
-            color: white;
-        }
+.profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
 
-        .btn-primary:hover {
-            background-color: #00897b;
-            transform: translateY(-2px);
-        }
+.hero-section h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 0;
+}
 
-        .btn-secondary {
-            background-color: transparent;
-            color: white;
-            border: 2px solid rgba(255, 255, 255, 0.2);
-        }
+.subtitle {
+    font-size: 20px;
+    color: #94a3b8;
+    margin-top: 10px;
+}
 
-        .btn-secondary:hover {
-            border-color: white;
-            background-color: rgba(255, 255, 255, 0.05);
-        }
+/* ================= BUTTONS ================= */
 
-        /* ======================================================================
-           CONTENT SECTIONS
-           ====================================================================== */
-        .section {
-            padding: 80px 0;
-        }
+.hero-buttons {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
 
-        .section-title {
-            font-size: 32px;
-            font-weight: 800;
-            color: #0f172a;
-            display: flex;
-            align-items: center;
-            margin-bottom: 32px;
-        }
+.btn {
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
 
-        .section-title .material-icons {
-            color: #00bfa5;
-            margin-right: 12px;
-            font-size: 32px;
-        }
+.btn-primary {
+    background-color: #00bfa5;
+    color: white;
+}
 
-        /* About Card */
-        .about-card {
-            background: white;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            display: flex;
-            gap: 40px;
-        }
+.btn-primary:hover {
+    background-color: #00897b;
+    transform: translateY(-2px);
+}
 
-        .about-profile-image {
-            width: 100%;
-            max-width: 300px;
-            border-radius: 12px;
-            object-fit: cover;
-        }
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
 
-        .skill-chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 20px;
-        }
+.btn-secondary:hover {
+    border-color: white;
+    background-color: rgba(255, 255, 255, 0.05);
+}
 
-        .skill-chip {
-            background-color: #f1f5f9;
-            color: #0f172a;
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-size: 14px;
-            font-weight: 500;
-        }
+/* ================= CONTENT SECTIONS ================= */
 
-        /* Project Grid */
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 24px;
-        }
+.section {
+    padding: 80px 0;
+}
 
-        .project-card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            transition: transform 0.3s;
-        }
+.section-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+}
 
-        .project-card:hover {
-            transform: translateY(-5px);
-        }
+.section-title .material-icons {
+    color: #00bfa5;
+    margin-right: 12px;
+    font-size: 32px;
+}
 
-        .project-image {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-        }
+/* ================= ABOUT SECTION ================= */
 
-        .project-info {
-            padding: 20px;
-        }
+.about-card {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
 
-        .btn-repo {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #0f172a;
-            color: white;
-            padding: 10px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-size: 14px;
-            margin-top: 15px;
-        }
+.about-content-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
 
-        /* Footer */
-        .footer {
-            background-color: #0f172a;
-            color: white;
-            padding: 40px 0;
-            text-align: center;
-        }
+.about-image {
+    flex-shrink: 0;
+}
 
-        @media (max-width: 768px) {
-            .about-card { flex-direction: column; }
-            .hero-section h1 { font-size: 36px; }
-        }
+.about-profile-image {
+    width: 250px;
+    height: 280px;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ================= SKILLS ================= */
+
+.skill-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.skill-chip {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ================= PROJECT GRID ================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color: #0f172a;
+    margin-top: 0;
+}
+
+.project-info p {
+    color: #64748b;
+}
+
+/* ================= PROJECT BUTTON ================= */
+
+.btn-repo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #0f172a;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.btn-repo:hover {
+    background: #00bfa5;
+}
+
+/* ================= CONTACT SECTION ================= */
+
+.contact-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-subtitle {
+    color: #64748b;
+}
+
+.contact-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f1f5f9;
+    padding: 10px 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.contact-chip .material-icons {
+    color: #00bfa5;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background-color: #0f172a;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .app-title {
+        font-size: 16px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        padding: 0 3px;
+    }
+
+    .hero-section {
+        padding: 70px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .about-card {
+        padding: 20px;
+    }
+
+    .about-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .about-profile-image {
+        width: 100%;
+        max-width: 250px;
+        height: 250px;
+        margin: 0 auto;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-title {
+        font-size: 26px;
+        justify-content: center;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 25px 18px;
+    }
+
+    .contact-chips {
+        flex-direction: column;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+
+    .app-title {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        gap: 2px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+        padding: 0 2px;
+    }
+
+    .hero-section h1 {
+        font-size: 26px;
+    }
+}
+
     </style>
 </head>
 
@@ -279,6 +461,12 @@
                 <div class="hero-buttons">
                     <button class="btn btn-primary" onclick="scrollToSection('projects-section')">View My Work</button>
                     <button class="btn btn-secondary" onclick="scrollToSection('contact-section')">Contact Me</button>
+                    <a href="https://github.com/vrindavijayan16"
+   target="_blank"
+   class="btn btn-secondary">
+    <span class="material-icons">code</span>
+    GitHub Profile
+</a>
                 </div>
             </div>
         </section>
@@ -292,24 +480,36 @@
                         </div>
                         <div class="about-text-content">
                             <h2 class="section-title"><span class="material-icons">star</span>About Me</h2>
-                            <p class="about-description">
-                                I’m Vrinda, a Flutter developer focused on crafting clean, responsive and delightful apps. 
-                                I enjoy turning ideas into products.
-                            </p>
+                           <p class="about-description">
+        I’m Vrinda Vijayan, a passionate Flutter Developer currently pursuing
+        my Master of Computer Applications (MCA). With a background in
+        Computer Applications, I enjoy building clean, responsive and
+        user-friendly applications using Flutter, Dart and Firebase.
+        I’m always interested in exploring new technologies and turning
+        creative ideas into practical digital solutions.
+    </p>
                             
                             <h3 class="skills-title">Skills</h3>
-                            <div class="skill-chips">
-                                <span class="skill-chip">Flutter & Dart</span>
-                                <span class="skill-chip">JAVA</span>
-                                <span class="skill-chip"> Python</span>
-                                <span class="skill-chip">HTML &CSS</span>
-                                <span class="skill-chip">Firebase</span>
-                                 <span class="skill-chip">C,C++ </span>
-                                   <span class="skill-chip">Android </span>
-                                   <span class="skill-chip">Django </span>
-                                      <span class="skill-chip">Numpy </span>  
-                                       <span class="skill-chip">Tkinter </span>  
-                            </div>
+                            
+
+<div class="skill-chips">
+    <span class="skill-chip">Flutter</span>
+    <span class="skill-chip">Dart</span>
+    <span class="skill-chip">Firebase</span>
+    <span class="skill-chip">Android Development</span>
+
+    <span class="skill-chip">Java</span>
+    <span class="skill-chip">Python</span>
+    <span class="skill-chip">C</span>
+    <span class="skill-chip">C++</span>
+
+    <span class="skill-chip">HTML</span>
+    <span class="skill-chip">CSS</span>
+    <span class="skill-chip">Django</span>
+
+    <span class="skill-chip">NumPy</span>
+    <span class="skill-chip">Tkinter</span>
+</div>
                         </div>
                     </div>
                 </div>
@@ -324,9 +524,9 @@
                         <img src="https://images.pexels.com/photos/827209/pexels-photo-827209.jpeg?cs=srgb&dl=pexels-saeid-anvar-827209.jpg&fm=jpg" alt="PhotoAlbum" class="project-image">
                         <div class="project-info">
                             <h3>PhotoAlbum</h3>
-                            <p>Organize and share photos with albums and tags.</p>
+                            <p>A photo gallery application that allows users to organize and share photos using albums and tags.</p>
                             <a href="https://vrindavijayan16.github.io/fp32/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -336,7 +536,7 @@
                             <h3>Student Registration</h3>
                             <p>allows students information.</p>
                             <a href="https://vrindavijayan16.github.io/fp23/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -346,7 +546,7 @@
                             <h3>Products app</h3>
                             <p>a piece of marketing copywriting that tells people what a product is and why it’s worth buying..</p>
                             <a href="https://vrindavijayan16.github.io/fp26/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>View Project
                             </a>
                         </div>
                     </div>
@@ -356,7 +556,7 @@
                             <h3>simple whatsapp</h3>
                             <p>a place to express yourself.</p>
                             <a href="https://vrindavijayan16.github.io/whatsapp/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -366,17 +566,17 @@
                             <h3>login me</h3>
                             <p>the gateway to a moile app.</p>
                             <a href="https://vrindavijayan16.github.io/fp33" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>View Project
                             </a>
                         </div>
                     </div>
                     <div class="project-card">
                         <img src="https://tse3.mm.bing.net/th/id/OIP.WnBdsCZEPNeMAE_1C0Th1wHaGe?pid=Api&P=0&h=180" alt="QuizApp" class="project-image">
                         <div class="project-info">
-                            <h3>QuizApp</h3>ssets/images/Quiz.png
+                            <h3>Quiz App</h3>
                             <p>mobile or web app where users answer fun questions on various topics to test their knowledge..</p>
                             <a href="https://vrindavijayan16.github.io/fp18" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -386,7 +586,7 @@
                             <h3>StudentResultApp</h3>
                             <p>generates student reports.</p>
                             <a href="https://vrindavijayan16.github.io/fp19/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>  View Project
                             </a>
                         </div>
                     </div>
@@ -396,7 +596,7 @@
                             <h3>Color Palette Picker</h3>
                             <p>Extract vibrant colors from photos in seconds. ✨ Save, organize, and access your personal palettes anytime... </p>
                             <a href="https://vrindavijayan16.github.io/fp20/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -406,7 +606,7 @@
                             <h3>feedbackformapp</h3>
                             <p>It consists of user opinions, suggestions, and criticisms regarding .</p>
                             <a href="https://vrindavijayan16.github.io/fp21/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -416,7 +616,7 @@
                             <h3>Daily Planner</h3>
                             <p>comprehensive project management platform with unique features of daily planning for individuals and teams..</p>
                             <a href="https://vrindavijayan16.github.io/fp22/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -426,7 +626,7 @@
                             <h3>Theme + Onboarding Demo</h3>
                             <p>the process of creating an engaging experience for new users that introduces them to your product and helps them experience its value.</p>
                             <a href="https://vrindavijayan16.github.io/fp34/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>View Project
                             </a>
                         </div>
                     </div>
@@ -436,7 +636,7 @@
                             <h3>Persistent Counter</h3>
                             <p>.a variable that retains its value between function calls or page reloads, allowing for continuous tracking or counting in applications</p>
                             <a href="https://vrindavijayan16.github.io/fp35/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -446,7 +646,7 @@
                             <h3>Personal Diary</h3>
                             <p>a private journal where individuals record their thoughts, feelings, experiences, and reflections, serving as a tool for self-expression and personal growth. .</p>
                             <a href="https://vrindavijayan16.github.io/fp36/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
                     </div>
@@ -456,7 +656,7 @@
                             <h3>blooddonorsapp</h3>
                             <p> allows donors to sort and filter blood donation requests based on location and blood group</p>
                             <a href="https://vrindavijayan16.github.io/blooddonorsapp/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>View Project
                             </a>
                         </div>
                     </div>
@@ -466,7 +666,7 @@
                             <h3>myg store</h3>
                             <p>What began as a single store soon grew to a series of stores as we found customers across the State increasingly loving our concept stores!</p>
                             <a href="https://vrindavijayan16.github.io/fluttermygstore/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span>View Project
                             </a>
                         </div>
                     </div>
@@ -476,20 +676,32 @@
                             <h3>swiggy cone</h3>
                             <p>The document provides specifications for developing a Swiggy clone application. It outlines the objectives...</p>
                             <a href="https://vrindavijayan16.github.io/flutterswiggycone/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                         </div>
+
                     </div>
                    
                     <div class="project-card">
                         <img src="https://tse4.mm.bing.net/th/id/OIP.gJwLpKtA5u-dZAwGCKMPzgHaD4?pid=Api&P=0&h=180" alt="flower" class="project-image">
                         <div class="project-info">
-                            <h3></h3>
-                            <p>The Animated Blooming Flowers is a web-based project, where HTML, CSS, and JavaScript combine to create a dynamic, interactive experience featuring realistic flower animations</p>
+                            <h3>  Animated Blooming Flowers </h3>
+                            <p> Animated Blooming Flowers is a web-based project, where HTML, CSS, and JavaScript combine to create a dynamic, interactive experience featuring realistic flower animations</p>
                             <a href="https://vrindavijayan16.github.io/html-project/" target="_blank" class="btn btn-repo">
-                                <span class="material-icons">code</span> View on GitHub
+                                <span class="material-icons">code</span> View Project
                             </a>
                             </div>
+                            </div>
+                            <div class="project-card">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.awqLPkX9XFXuhXIREbDMGwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Snake Eating Food Game" class="project-image">
+                        <div class="project-info">
+                            <h3>Snake Eating Food Game</h3>
+<p>An interactive game where players control a snake to eat food, increase their score, and avoid collisions.</p>
+                            <a href="https://vrindavijayan16.github.io/snake_game/" target="_blank" class="btn btn-repo">
+                                <span class="material-icons">code</span> View Project
+                            </a>
+                             
+                        </div>
                         </div>
                     </div>
                 </div>
@@ -503,24 +715,32 @@
                     <p class="contact-subtitle">
                         Have a project in mind? Let’s build something great together.
                     </p>
-                    <div class="contact-chips">
-                        <span class="contact-chip">
-                            <span class="material-icons">email</span> vrindaammu321@gmail.com
-                        </span>
-                        <span class="contact-chip">
-                            <span class="material-icons">phone</span> +91 8848056694
-                        </span>
-                        <span class="contact-chip">
-                            <span class="material-icons">location_on</span> Kerala, India
-                        </span>
-                    </div>
+                  <div class="contact-chips">
+
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vrindaammu321@gmail.com"
+   target="_blank"
+   class="contact-chip">
+    <span class="material-icons">email</span>
+    vrindaammu321@gmail.com
+</a>
+    <a href="tel:+918848056694" class="contact-chip">
+        <span class="material-icons">phone</span>
+        +91 8848056694
+    </a>
+
+    <span class="contact-chip">
+        <span class="material-icons">location_on</span>
+        Kerala, India
+    </span>
+
+</div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>© 2025 Vrinda Vijayan • Built with Flutter (HTML/CSS/JS recreation)</p>
+       <p>© 2027 Vrinda Vijayan • Built with HTML, CSS & JavaScript</p>
     </footer>
 
     <script>
